@@ -1,4 +1,4 @@
-![](https://github.com/joshleeck/WPNM-M3/blob/master/Logos.png)
+![](https://github.com/joshleeck/WPNM-M3/blob/b2d4e6e718714bd1b966b294140d5f6be0c25c27/Logos.png)
 
 # **Weather Prediction by Numerical Methods Module 3 (WPNM-M3)**
 
