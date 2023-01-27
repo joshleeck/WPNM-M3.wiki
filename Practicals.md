@@ -4,6 +4,6 @@
 [Practical Sheet 2](https://drive.google.com/file/d/1JtwQNDBOjD--SPtQ36ehj0QsKWrFOtPz/view?usp=share_link)
 
 # WRFDA code and setup
-[Practical 1 - Observation Processing](tbd)
+[Practical 1 - Observations Processing](tbd)
 
 [Practical 2 - Generation of B-matrix](tbd)
