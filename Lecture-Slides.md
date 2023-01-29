@@ -6,9 +6,9 @@
 3. [The atmospheric observation network](tbd)
 
 ## Day 2
-4. [3D-Var](tbd)
+4. [3D-Var](https://docs.google.com/presentation/d/1jS64mmR3v90l5PfuzVn9VNS0KIQouES8/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
-5. [4D-Var](tbd)
+5. [4D-Var](https://docs.google.com/presentation/d/1X3hNZN8BQKEn_dA3phTtzPpSg2TaDgz9/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 6. [WRFDA overview](tbd)
 
@@ -19,10 +19,10 @@
 
 9. [Ensemble Kalman Filters](tbd)
 
-10. [Hybrid DA](tbd)
+10. [Hybrid DA](https://docs.google.com/presentation/d/1KDO8McNJ1YsDBFDYz7t98_XSHHhrxG1U/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 ## Day 4
-11. [MSS' SINGV-DA system](tbd)
+11. [MSS' SINGV-DA system](https://docs.google.com/presentation/d/1e56-p5XzOz2orInY2ZlidqMPhp58A84W/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 12. [WRFDA applications](tbd)
 
