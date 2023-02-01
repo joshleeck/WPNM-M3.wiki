@@ -42,4 +42,4 @@
 ## Miscellaneous
 [Workshop overview and objectives](tbd)
 
-[DA efforts in Singapore and the UM partnership](tbd)
+[Future DA efforts in the region](tbd)
