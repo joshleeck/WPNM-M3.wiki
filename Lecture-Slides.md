@@ -3,7 +3,7 @@
 
 2. [Overview of DA methods](tbd)
 
-3. [The atmospheric observation network](tbd)
+3. [The atmospheric observation network](https://docs.google.com/presentation/d/1Eumn6sNTANqR64bJ89QpDLwxQzOvIdVy/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 ## Day 2
 4. [3D-Var](https://docs.google.com/presentation/d/1jS64mmR3v90l5PfuzVn9VNS0KIQouES8/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
@@ -26,14 +26,14 @@
 
 12. [WRFDA applications](tbd)
 
-13. [Reanalysis applications](tbd)
+13. [Reanalysis applications](https://docs.google.com/presentation/d/19DjRltdOZ9Cg2pKPDkJqw5jCdOxaegcw/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 14. [Assessing observation impact](tbd)
 
 15. [Coupled DA](tbd)
 
 ## Day 5
-16. [Machine learning and DA](tbd)
+16. [Machine learning and DA](https://docs.google.com/presentation/d/1OzuX3fD4LVGlMvKEEZnPBYXFOulnfj29/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 17. [Plenary session: Recap of topics covered and learning consolidation activities](tbd)
 
