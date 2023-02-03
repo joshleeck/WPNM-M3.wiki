@@ -41,5 +41,3 @@
 
 ## Miscellaneous
 [Workshop overview and objectives](tbd)
-
-[Future DA efforts in the region](tbd)
