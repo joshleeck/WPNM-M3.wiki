@@ -37,7 +37,7 @@
 
 17. [Plenary session: Recap of topics covered and learning consolidation activities](tbd)
 
-18. [Plenary session: Discussion of future DA efforts in the region](tbd)
+18. [Plenary session: Discussion of future DA efforts in the region](https://docs.google.com/presentation/d/1X_ytCnJTP4rUH8GT6AqDEyESr-VfgZiP/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 ## Miscellaneous
 [Workshop overview and objectives](tbd)
