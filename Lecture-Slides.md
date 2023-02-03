@@ -40,4 +40,4 @@
 18. [Plenary session: Discussion of future DA efforts in the region](https://docs.google.com/presentation/d/1X_ytCnJTP4rUH8GT6AqDEyESr-VfgZiP/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 ## Miscellaneous
-[Workshop overview and objectives](tbd)
+[Welcome and introduction](https://docs.google.com/presentation/d/1csrBKXg8tLZDa52k46dOFKiphAuI68UO/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
