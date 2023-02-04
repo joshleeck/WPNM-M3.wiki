@@ -28,7 +28,7 @@
 
 13. [Reanalysis applications](https://docs.google.com/presentation/d/19DjRltdOZ9Cg2pKPDkJqw5jCdOxaegcw/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
-14. [Assessing observation impact](tbd)
+14. [Assessing observation impact](https://docs.google.com/presentation/d/1KJq0GxgnyZHHyZ4GExdLgDDK6MXN3MB4/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 15. [Coupled DA](https://docs.google.com/presentation/d/1Eumn6sNTANqR64bJ89QpDLwxQzOvIdVy/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
