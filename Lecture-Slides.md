@@ -1,5 +1,5 @@
 ## Day 1
-1. [Basic concepts of DA](tbd)
+1. [Basic concepts of DA](https://docs.google.com/presentation/d/19El1ZVIhwC1BwlCvNPg-fm7PrXuNZrYj/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 2. [Overview of DA methods](https://docs.google.com/presentation/d/1EneTiE9fEBHBHUATQPe_biXtv_tEZvHp/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
@@ -10,14 +10,14 @@
 
 5. [4D-Var](https://docs.google.com/presentation/d/1X3hNZN8BQKEn_dA3phTtzPpSg2TaDgz9/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
-6. [WRFDA overview](tbd)
+6. [WRFDA overview](https://docs.google.com/presentation/d/1_HcsaLA83NklGHH72jA7pG52R1lOyaho/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
-7. [3D-Var in WRFDA and basic namelist settings](tbd)
+7. [3D-Var in WRFDA and basic namelist settings](https://docs.google.com/presentation/d/1Fh3URtenUEWQlQ2KMyMNqAwAw8zWLDRP/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 ## Day 3
-8. [Background error modelling in NWP](tbd)
+8. [Background error modelling in NWP](https://docs.google.com/presentation/d/1WXy3k37DORiqylJ_o4frxuiEHWZTpxgR/edit?usp=sharing&ouid=114140067814179413982&rtpof=true&sd=true)
 
-9. [Ensemble Kalman Filters](tbd)
+9. [Ensemble Kalman Filters](https://docs.google.com/presentation/d/1KOYkh9OGBTyIdi4jZ13nXexWLRMd0qty/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 10. [Hybrid DA](https://docs.google.com/presentation/d/1KDO8McNJ1YsDBFDYz7t98_XSHHhrxG1U/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
