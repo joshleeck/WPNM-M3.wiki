@@ -1,7 +1,7 @@
 ## Day 1
 1. [Basic concepts of DA](tbd)
 
-2. [Overview of DA methods](tbd)
+2. [Overview of DA methods](https://docs.google.com/presentation/d/1EneTiE9fEBHBHUATQPe_biXtv_tEZvHp/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 3. [The atmospheric observation network](https://docs.google.com/presentation/d/1Eumn6sNTANqR64bJ89QpDLwxQzOvIdVy/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
