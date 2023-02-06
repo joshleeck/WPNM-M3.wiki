@@ -41,3 +41,9 @@
 
 ## Miscellaneous
 [Welcome and introduction](https://docs.google.com/presentation/d/1csrBKXg8tLZDa52k46dOFKiphAuI68UO/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
+
+SINGV papers
+- [SINGV summary](https://doi.org/10.29037/ajstd.581)
+- [SINGV-DA](https://doi.org/10.1002/qj.3774)
+- [SINGV-DS](https://doi.org/10.1002/qj.3895)
+- [SINGV-EPS](https://doi.org/10.1002/qj.3601)
