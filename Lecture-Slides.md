@@ -24,7 +24,7 @@
 ## Day 4
 11. [MSS' SINGV-DA system](https://docs.google.com/presentation/d/1e56-p5XzOz2orInY2ZlidqMPhp58A84W/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
-12. [WRFDA applications](https://docs.google.com/presentation/d/1Nk_RjEun8JciEroTdNNw-1zPt8oSPiNk/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
+12. [WRFDA (and other DA) applications](https://docs.google.com/presentation/d/1Nk_RjEun8JciEroTdNNw-1zPt8oSPiNk/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 13. [Reanalysis applications](https://docs.google.com/presentation/d/19DjRltdOZ9Cg2pKPDkJqw5jCdOxaegcw/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
