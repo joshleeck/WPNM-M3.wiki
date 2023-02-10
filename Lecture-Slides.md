@@ -35,7 +35,7 @@
 ## Day 5
 16. [Machine learning and DA](https://docs.google.com/presentation/d/1OzuX3fD4LVGlMvKEEZnPBYXFOulnfj29/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
-17. [Plenary session: Recap of topics covered and learning consolidation activities](tbd)
+17. [Plenary session: Recap of topics covered and learning consolidation activities](https://docs.google.com/presentation/d/1ZklMyWIBxEMKcQoMci5IiauIDd1EII-X/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
 18. [Plenary session: Discussion of future DA efforts in the region](https://docs.google.com/presentation/d/1X_ytCnJTP4rUH8GT6AqDEyESr-VfgZiP/edit?usp=share_link&ouid=114140067814179413982&rtpof=true&sd=true)
 
